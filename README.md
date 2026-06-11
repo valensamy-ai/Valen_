@@ -1,14 +1,13 @@
 # Valen_ 🔥
-Estudiante de desarrollo de software y programación, con enfoque en páginas web y app. :accessibility:
 
-#**PROGRAMACIÓN**
-Node. js,
-JavaScript,
-Tailwind  CSS,
-React
+Desarrolladora de software con enfoque en sitios para negocios, mejoramiento y visibilidad de negocios
 
-#**PROYECTOS**
-Desarrollo de página básica, tipo Landipage para cafetería.
+## 🛠️ Programación
+Node.js · JavaScript · Tailwind CSS · React
+
+## 🚀 Proyectos
+- Landing page para cafetería
+  
 
 
 
